@@ -1,0 +1,13 @@
+{
+  "name": "pigeon",
+  "main": "index.js",
+  "dependencies": {
+    "@types/node": "^24.0.15",
+    "esbuild": "^0.25.8",
+    "node-fetch": "^3.3.2",
+    "paperts-feature-bridge": "file:paperts-feature-bridge",
+    "paperts-java-ts-bind": "github:MetlHedd/java-ts-bind#1.20-R0.1-SNAPSHOT",
+    "typescript": "^5.8.3"
+  },
+  "runType": "AsynchronousOnNextTick"
+}

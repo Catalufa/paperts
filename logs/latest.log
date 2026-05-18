@@ -1,0 +1,104 @@
+[23:07:13] [ServerMain/INFO]: [bootstrap] Running Java 25 (OpenJDK 64-Bit Server VM 25.0.3+9-LTS; Amazon.com Inc. Corretto-25.0.3.9.1) on Windows 11 10.0 (amd64)
+[23:07:13] [ServerMain/INFO]: [bootstrap] Loading Paper 26.1.2-64-main@2186e1e (2026-05-16T22:33:57Z) for Minecraft 26.1.2
+[23:07:14] [ServerMain/INFO]: [PluginInitializerManager] Initializing plugins...
+[23:07:14] [ServerMain/INFO]: [PluginInitializerManager] Initialized 1 plugin
+[23:07:14] [ServerMain/INFO]: [PluginInitializerManager] Bukkit plugins (1):
+ - PaperTS (1.2.0)
+[23:07:19] [ServerMain/INFO]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, profilesHost=https://api.mojang.com, name=PROD]
+[23:07:20] [ServerMain/INFO]: Loaded 1515 recipes
+[23:07:20] [ServerMain/INFO]: Loaded 1617 advancements
+[23:07:20] [ServerMain/INFO]: [ca.spottedleaf.dataconverter.minecraft.datatypes.MCTypeRegistry] Initialising converters for DataConverter...
+[23:07:21] [ServerMain/INFO]: [ca.spottedleaf.dataconverter.minecraft.datatypes.MCTypeRegistry] Finished initialising converters for DataConverter in 295.3ms
+[23:07:21] [Server thread/INFO]: Starting minecraft server version 26.1.2
+[23:07:21] [Server thread/INFO]: Loading properties
+[23:07:21] [Server thread/INFO]: This server is running Paper version 26.1.2-64-main@2186e1e (2026-05-16T22:33:57Z) (Implementing API version 26.1.2.build.64-stable)
+[23:07:21] [Server thread/INFO]: [spark] This server bundles the spark profiler. For more information please visit https://docs.papermc.io/paper/profiling
+[23:07:21] [Server thread/INFO]: Using 4 threads for Netty based IO
+[23:07:21] [Server thread/INFO]: Server Ping Player Sample Count: 12
+[23:07:21] [Server thread/INFO]: [MoonriseCommon] Paper is using 3 worker threads, 1 I/O threads
+[23:07:21] [Server thread/INFO]: Default game type: SURVIVAL
+[23:07:21] [Server thread/INFO]: Generating keypair
+[23:07:21] [Server thread/INFO]: Starting Minecraft server on *:25565
+[23:07:21] [Server thread/INFO]: Paper: Using Java compression from Velocity.
+[23:07:21] [Server thread/INFO]: Paper: Using Java cipher from Velocity.
+[23:07:21] [Server thread/INFO]: [PaperTS] Loading server plugin PaperTS v1.2.0
+[23:07:21] [Server thread/INFO]: Server permissions file permissions.yml is empty, ignoring it
+[23:07:21] [Server thread/INFO]: Preparing level "world"
+[23:07:22] [Server thread/INFO]: Loading 0 persistent chunks for level 'minecraft:overworld'...
+[23:07:22] [Server thread/INFO]: Preparing spawn area: 100%
+[23:07:22] [Server thread/INFO]: Prepared spawn area in 2 ms
+[23:07:22] [Server thread/INFO]: Loading 0 persistent chunks for level 'minecraft:the_nether'...
+[23:07:22] [Server thread/INFO]: Prepared spawn area in 0 ms
+[23:07:22] [Server thread/INFO]: Loading 0 persistent chunks for level 'minecraft:the_end'...
+[23:07:22] [Server thread/INFO]: Prepared spawn area in 1 ms
+[23:07:22] [Server thread/INFO]: Done preparing level "world" (0.404s)
+[23:07:22] [Server thread/INFO]: [PaperTS] Enabling PaperTS v1.2.0
+[23:07:22] [Server thread/INFO]: [PaperTS] Detected OS: Windows 11, Architecture: amd64
+[23:07:22] [Server thread/INFO]: [PaperTS] Using Node.js package: javet-node-windows-x86_64
+[23:07:22] [Server thread/INFO]: [spark] Starting background profiler...
+[23:07:22] [Server thread/INFO]: [spark] The async-profiler engine is not supported for your os/arch (windows11/amd64), so the built-in Java engine will be used instead.
+[23:07:22] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[23:07:22] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
+[23:07:22] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
+[23:07:22] [Server thread/INFO]: ThreadedAnvilChunkStorage (world): All chunks are saved
+[23:07:22] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[23:07:22] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[23:07:22] [Server thread/INFO]: ThreadedAnvilChunkStorage: All dimensions are saved
+[23:07:22] [Server thread/INFO]: Running delayed init tasks
+[23:07:22] [Server thread/INFO]: Done (10.118s)! For help, type "help"
+[23:07:23] [Thread-9/INFO]: [PaperTS] Script is up and running for path: plugins\PaperTS\pigeon
+[23:07:26] [User Authenticator #0/INFO]: UUID of player Catalufa is e56753a1-e18d-4f50-b857-9cbca44db323
+[23:07:27] [Server thread/INFO]: Catalufa[/127.0.0.1:61069] logged in with entity id 59 at ([minecraft:overworld]0.0, 80.0, 0.0)
+[23:07:34] [Server thread/INFO]: Catalufa issued server command: /world create blank 2301
+[23:07:34] [Server thread/INFO]: [LegacyCraftBukkitWorldMigration] Starting legacy CraftBukkit import for world '2301' (minecraft:2301)
+[23:07:34] [Server thread/INFO]: [WorldMigrationSupport] Migrating world directory from .\2301\dimensions\minecraft\overworld\region to .\world\dimensions\minecraft\2301\region
+[23:07:34] [Server thread/INFO]: [WorldMigrationSupport] Migrating world directory from .\2301\dimensions\minecraft\overworld\entities to .\world\dimensions\minecraft\2301\entities
+[23:07:34] [Server thread/INFO]: [WorldMigrationSupport] Migrating world directory from .\2301\dimensions\minecraft\overworld\poi to .\world\dimensions\minecraft\2301\poi
+[23:07:35] [Server thread/INFO]: [LegacyCraftBukkitWorldMigration] Completed legacy CraftBukkit import for world '2301' (minecraft:2301)
+[23:07:35] [Server thread/INFO]: Loading 0 persistent chunks for level 'minecraft:2301'...
+[23:07:35] [Server thread/INFO]: Prepared spawn area in 0 ms
+[23:07:36] [Server thread/INFO]: Catalufa issued server command: /world list
+[23:07:38] [Server thread/INFO]: Catalufa issued server command: /world 2301
+[23:07:44] [Server thread/INFO]: Catalufa issued server command: /world remove 2301
+[23:08:24] [Server thread/INFO]: Catalufa issued server command: /world world
+[23:08:26] [Server thread/INFO]: Catalufa issued server command: /world remove 2301
+[23:08:47] [Server thread/INFO]: Reloading PaperTS modules...
+[23:08:47] [Thread-2/INFO]: [PaperTS] Closing runtime for path: plugins\PaperTS\pigeon
+[23:08:47] [Thread-2/WARN]: [com.caoccao.javet.interop.engine.JavetEnginePool] 4 V8 object(s) not recycled, 0 weak, 0 module(s).
+[23:08:47] [Thread-2/WARN]: [com.caoccao.javet.interop.engine.JavetEnginePool] 23 V8 callback context object(s) not recycled.
+[23:08:48] [Thread-11/INFO]: [PaperTS] Script is up and running for path: plugins\PaperTS\pigeon
+[23:08:52] [Server thread/INFO]: Catalufa issued server command: /world 2301
+[23:08:56] [Server thread/INFO]: Catalufa issued server command: /world remove 2301
+[23:09:27] [Server thread/INFO]: Catalufa issued server command: /world world
+[23:09:35] [Server thread/INFO]: Reloading PaperTS modules...
+[23:09:35] [Thread-10/INFO]: [PaperTS] Closing runtime for path: plugins\PaperTS\pigeon
+[23:09:35] [Thread-10/WARN]: [com.caoccao.javet.interop.engine.JavetEnginePool] 4 V8 object(s) not recycled, 0 weak, 0 module(s).
+[23:09:35] [Thread-10/WARN]: [com.caoccao.javet.interop.engine.JavetEnginePool] 23 V8 callback context object(s) not recycled.
+[23:09:36] [Thread-13/INFO]: [PaperTS] Script is up and running for path: plugins\PaperTS\pigeon
+[23:09:37] [Server thread/INFO]: Catalufa issued server command: /world remove 2301
+[23:09:37] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'minecraft:2301'
+[23:09:37] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'minecraft:2301'
+[23:09:37] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'minecraft:2301'
+[23:09:37] [Server thread/INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'minecraft:2301'
+[23:09:43] [Server thread/INFO]: Catalufa issued server command: /world create blank 2301
+[23:09:43] [Server thread/INFO]: [LegacyCraftBukkitWorldMigration] Starting legacy CraftBukkit import for world '2301' (minecraft:2301)
+[23:09:43] [Server thread/INFO]: [WorldMigrationSupport] Migrating world directory from .\2301\dimensions\minecraft\overworld\region to .\world\dimensions\minecraft\2301\region
+[23:09:43] [Server thread/INFO]: [WorldMigrationSupport] Migrating world directory from .\2301\dimensions\minecraft\overworld\entities to .\world\dimensions\minecraft\2301\entities
+[23:09:43] [Server thread/INFO]: [WorldMigrationSupport] Migrating world directory from .\2301\dimensions\minecraft\overworld\poi to .\world\dimensions\minecraft\2301\poi
+[23:09:43] [Server thread/INFO]: [LegacyCraftBukkitWorldMigration] Completed legacy CraftBukkit import for world '2301' (minecraft:2301)
+[23:09:43] [Server thread/INFO]: Loading 0 persistent chunks for level 'minecraft:2301'...
+[23:09:43] [Server thread/INFO]: Prepared spawn area in 2 ms
+[23:09:46] [Server thread/INFO]: Catalufa issued server command: /world 2301
+[23:09:52] [Server thread/INFO]: Catalufa issued server command: /world remove 2301
+[23:09:52] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'minecraft:2301'
+[23:09:52] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'minecraft:2301'
+[23:09:52] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'minecraft:2301'
+[23:09:52] [Server thread/INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'minecraft:2301'
+[23:16:45] [Server thread/INFO]: Catalufa lost connection: Disconnected
+[23:18:14] [Server thread/INFO]: Stopping server
+[23:18:14] [Server thread/INFO]: [PaperTS] Disabling PaperTS v1.2.0
+[23:18:14] [Server thread/INFO]: Saving players
+[23:18:14] [Thread-12/INFO]: [PaperTS] Closing runtime for path: plugins\PaperTS\pigeon
+[23:18:14] [Thread-12/WARN]: [com.caoccao.javet.interop.engine.JavetEnginePool] 4 V8 object(s) not recycled, 0 weak, 0 module(s).
+[23:18:14] [Thread-12/WARN]: [com.caoccao.javet.interop.engine.JavetEnginePool] 23 V8 callback context object(s) not recycled.
+[23:18:15] [Server thread/INFO]: Saving worlds
